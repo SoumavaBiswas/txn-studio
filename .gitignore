@@ -1,0 +1,48 @@
+# ===== Secrets / env =====
+.env
+.env.*
+!.env.example
+*.local
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== Editors / IDEs =====
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ===== Python (txn-orchestrator) =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+.venv/
+venv/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.coverage
+htmlcov/
+
+# ===== Node / Next.js (txn-orchestrator-ui) =====
+node_modules/
+.next/
+out/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.tsbuildinfo
+next-env.d.ts
+
+# ===== Logs =====
+*.log
+logs/
+
+# ===== Docker =====
+# local compose overrides
+docker-compose.override.yml
